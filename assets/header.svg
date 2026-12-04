@@ -1,85 +1,77 @@
-<svg width="1000" height="290" viewBox="0 0 1000 290" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Nouhaila Makoudi — Software Engineer, AI Automation & Data/BI">
+<svg width="1000" height="250" viewBox="0 0 1000 250" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Oct-oplus — Software, AI Automation & Data/BI">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1000" y2="290" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1000" y2="250" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0b0912"/>
       <stop offset="55%" stop-color="#110d1c"/>
       <stop offset="100%" stop-color="#07060b"/>
     </linearGradient>
 
-    <radialGradient id="goldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(830 55) rotate(130) scale(340 220)">
+    <radialGradient id="goldGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(830 50) rotate(130) scale(320 200)">
       <stop offset="0%" stop-color="#e6c687" stop-opacity="0.28"/>
       <stop offset="65%" stop-color="#e6c687" stop-opacity="0.04"/>
       <stop offset="100%" stop-color="#e6c687" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 250) rotate(-20) scale(380 210)">
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(170 220) rotate(-20) scale(360 190)">
       <stop offset="0%" stop-color="#b794f4" stop-opacity="0.25"/>
       <stop offset="65%" stop-color="#b794f4" stop-opacity="0.04"/>
       <stop offset="100%" stop-color="#b794f4" stop-opacity="0"/>
     </radialGradient>
 
-    <linearGradient id="accentText" x1="180" y1="0" x2="820" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="accentText" x1="160" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#f5e2ba"/>
       <stop offset="52%" stop-color="#e6c687"/>
       <stop offset="100%" stop-color="#c4b5fd"/>
     </linearGradient>
 
-    <linearGradient id="borderGrad" x1="0" y1="0" x2="1000" y2="290" gradientUnits="userSpaceOnUse">
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1000" y2="250" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#e6c687" stop-opacity="0.34"/>
       <stop offset="50%" stop-color="#b794f4" stop-opacity="0.22"/>
       <stop offset="100%" stop-color="#e6c687" stop-opacity="0.28"/>
     </linearGradient>
   </defs>
 
-  <!-- Card Shell -->
-  <rect x="1" y="1" width="998" height="288" rx="22" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.2"/>
-  <rect x="1" y="1" width="998" height="288" rx="22" fill="url(#goldGlow)"/>
-  <rect x="1" y="1" width="998" height="288" rx="22" fill="url(#violetGlow)"/>
+  <rect x="1" y="1" width="998" height="248" rx="22" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.2"/>
+  <rect x="1" y="1" width="998" height="248" rx="22" fill="url(#goldGlow)"/>
+  <rect x="1" y="1" width="998" height="248" rx="22" fill="url(#violetGlow)"/>
 
-  <!-- Subtle Geometric Orbit Rings (Right Side) -->
-  <circle cx="855" cy="145" r="96" stroke="#e6c687" stroke-opacity="0.14" stroke-dasharray="4 6"/>
-  <circle cx="855" cy="145" r="64" stroke="#b794f4" stroke-opacity="0.18"/>
-  <circle cx="855" cy="145" r="24" fill="#e6c687" fill-opacity="0.08" stroke="#e6c687" stroke-opacity="0.35"/>
-  <text x="855" y="151" text-anchor="middle" fill="#f5e2ba" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="2">&lt;/&gt;</text>
+  <!-- Subtle Geometric Orbit Rings -->
+  <circle cx="855" cy="125" r="82" stroke="#e6c687" stroke-opacity="0.14" stroke-dasharray="4 6"/>
+  <circle cx="855" cy="125" r="54" stroke="#b794f4" stroke-opacity="0.18"/>
+  <circle cx="855" cy="125" r="22" fill="#e6c687" fill-opacity="0.08" stroke="#e6c687" stroke-opacity="0.35"/>
+  <text x="855" y="131" text-anchor="middle" fill="#f5e2ba" font-family="Georgia, 'Times New Roman', serif" font-size="15" letter-spacing="2">&lt;/&gt;</text>
 
-  <!-- Soft Twinkling Starlight Particles -->
-  <circle cx="112" cy="56" r="1.6" fill="#f5e2ba">
+  <!-- Soft Twinkling Stars -->
+  <circle cx="110" cy="48" r="1.5" fill="#f5e2ba">
     <animate attributeName="opacity" values="0.25;0.9;0.25" dur="4.2s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="670" cy="48" r="1.4" fill="#c4b5fd">
+  <circle cx="675" cy="44" r="1.4" fill="#c4b5fd">
     <animate attributeName="opacity" values="0.8;0.2;0.8" dur="5.1s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="748" cy="228" r="1.8" fill="#e6c687">
+  <circle cx="748" cy="198" r="1.7" fill="#e6c687">
     <animate attributeName="opacity" values="0.3;0.95;0.3" dur="3.8s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="918" cy="72" r="1.5" fill="#f5e2ba">
+  <circle cx="918" cy="64" r="1.4" fill="#f5e2ba">
     <animate attributeName="opacity" values="0.9;0.2;0.9" dur="4.6s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="72" cy="222" r="1.3" fill="#b794f4">
-    <animate attributeName="opacity" values="0.2;0.85;0.2" dur="5.4s" repeatCount="indefinite"/>
-  </circle>
 
-  <!-- Kicker -->
-  <text x="58" y="68" fill="#e6c687" font-family="'Courier New', monospace" font-size="12" letter-spacing="2.4">
-    ✦  STATE ENGINEER · EMSI (MIAG)
+  <text x="58" y="62" fill="#e6c687" font-family="'Courier New', monospace" font-size="12" letter-spacing="2.2">
+    ✦  SOFTWARE · AI AUTOMATION · DATA &amp; BI
   </text>
 
-  <!-- Main Name -->
-  <text x="58" y="132" fill="#f7f4ee" font-family="Georgia, 'Times New Roman', serif" font-size="50" font-weight="400" letter-spacing="-0.5">
-    Nouhaila <tspan fill="url(#accentText)" font-style="italic">Makoudi</tspan>
+  <text x="58" y="122" fill="#f7f4ee" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="400">
+    Hey there, welcome to <tspan fill="url(#accentText)" font-style="italic">Oct-oplus</tspan>
   </text>
 
-  <!-- Positioning Line -->
-  <text x="58" y="172" fill="#afa9bc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="300">
-    Building intelligent Full-Stack &amp; Mobile products, 24/7 AI bots, and Data/BI architectures.
+  <text x="58" y="160" fill="#afa9bc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="300">
+    Turning tricky ideas into clean apps, smart 24/7 bots, and clear data stories.
   </text>
 
-  <!-- Bottom Availability Pill -->
-  <rect x="58" y="206" width="356" height="36" rx="18" fill="#141020" stroke="#e6c687" stroke-opacity="0.28"/>
-  <circle cx="78" cy="224" r="4" fill="#e6c687">
+  <rect x="58" y="186" width="290" height="32" rx="16" fill="#141020" stroke="#e6c687" stroke-opacity="0.26"/>
+  <circle cx="76" cy="202" r="3.8" fill="#e6c687">
     <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
   </circle>
-  <text x="92" y="229" fill="#f5e2ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">
-    Available for Full-Time Roles &amp; Freelance Missions
+  <text x="90" y="207" fill="#f5e2ba" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">
+    Open to full-time roles &amp; freelance
   </text>
 </svg>
