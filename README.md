@@ -25,8 +25,4 @@ Hi! 👋 I'm a Software &amp; Data Engineer who loves building things that actua
 
 <br />
 
-<p align="center">
-  <a href="https://github.com/Oct-oplus/new-version-cv">
-    <img src="https://img.shields.io/badge/✦_Check_Out_My_Portfolio-141020?style=for-the-badge&logo=github&logoColor=e6c687" alt="Portfolio" />
-  </a>
-</p>
+
